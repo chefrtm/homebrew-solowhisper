@@ -1,6 +1,6 @@
 cask "solowhisper" do
-  version "2.1.0"
-  sha256 "57d4e326d583e6444089048d80d08266209587a5f4515212bf784153631b4068"
+  version "2.1.1"
+  sha256 "77b02a63e9978c6882ece2f0cea5e2cf33f220b48b173552065ba0cc6071f468"
 
   url "https://github.com/chefrtm/solowhisper/releases/download/v#{version}/SoloWhisper.app.zip"
   name "SoloWhisper"
